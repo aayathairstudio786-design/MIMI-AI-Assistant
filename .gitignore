@@ -1,0 +1,6 @@
+secrets.properties
+app/google-services.json
+
+.gradle/
+build/
+app/build/
