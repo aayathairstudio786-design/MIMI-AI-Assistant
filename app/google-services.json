@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "533829609816",
+    "project_id": "mimi-ai-9bfd3",
+    "storage_bucket": "mimi-ai-9bfd3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:533829609816:android:acd176519ad4be1809dd2d",
+        "android_client_info": {
+          "package_name": "com.mimi.assistant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCpiFElXQZlulCndkbZpke4JAvheqDEAg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
