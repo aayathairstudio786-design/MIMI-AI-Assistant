@@ -26,12 +26,6 @@ jobs:
         with:
           gradle-version: '8.7'
 
-      - name: Add Firebase config
-        env:
-          FIREBASE_CONFIG: ${{ secrets.FIREBASE_CONFIG }}
-        run: |
-          echo "$FIREBASE_CONFIG" | base64 -d > app/google-services.json
-
       - name: Build APK
         run: gradle assembleDebug
 
